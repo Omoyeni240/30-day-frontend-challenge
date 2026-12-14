@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Registration Forms</h1>
+    <form action="/submit" method-"post">
+   <fieldset><Legend>Student details</Legend><p> <label for="name">Full Name:</label> 
+    <input type="text" id="Full name"name="Full name" required placeholder="John Doe">
+    </p>
+    <p>
+    <label for="email">Email:</label>
+    <input type="text" id="email"names="email"required placeholder="info@example.com">
+    </p>
+    <label for="phone number">Phone number:</label>
+    <input type="text" id="Phone"name="phone"required maxlength="11"placeholder="08014273972">
+    <p>
+    <label for="password">Password:</label>
+    <input type="text" id="Password" name="Password"required placeholder="*******"
+    </p>
+  
+     <p>
+    <label for="DOB">Date of Birth:</label>
+    <input type="date" id="DOB" name="Date of birth"required placeholder="dd/mm/yyyy" start="1980-01-01"end="2026-12-31" step="10"
+     </p>
+      </fieldset>
+     <p>
+        <label for="gender-female">Female</label>
+        <input type="radio" id="gender-female" name="gender" value="female">
+        <div>
+            <label for="gender-male">Male</label>
+            <input type="radio" id="gender-male" name="gender" value="male">
+        </div>
+     </p>
+     
+     <p>
+        <label for="course">Course:</label>
+        <select id="course"name="course"required>
+            <option value="">Select course</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="Javascript">Javascript</option>
+        </select>
+     </p>
+     <p><legend>Interests</legend>
+         <label class="checkbox-option">Phyton</label>
+        <input type="checkbox" id="interests" name="interests"required>
+        
+        <input type="checkbox" id="interests" name="interests"required>
+        <label for="interests">React</label>
+     </p>
+     <p>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Enter your Message"></textarea>
+     </p>
+    <p>
+    <button type="submit">Register</button>
+    <button type="submit">Reset</button>
+    </p>
+    </form>
+</body>
+</body>
+</html>
